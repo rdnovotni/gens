@@ -6,12 +6,12 @@
     <RootNamespace>Gens.NativeSpike</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="SkiaSharp" Version="3.119.1" />
-    <PackageReference Include="SkiaSharp.HarfBuzz" Version="3.119.1" />
-    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="8.3.1.2" />
-    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="3.119.1" />
-    <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="3.119.1" />
-    <PackageReference Include="Svg.Skia" Version="3.2.1" />
+    <PackageReference Include="SkiaSharp" Version="4.158.0" />
+    <PackageReference Include="SkiaSharp.HarfBuzz" Version="4.158.0" />
+    <PackageReference Include="HarfBuzzSharp.NativeAssets.Linux" Version="15.0.0" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux" Version="4.158.0" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="4.158.0" />
+    <PackageReference Include="Svg.Skia" Version="5.2.4" />
   </ItemGroup>
   <ItemGroup><None Update="Fixtures/**/*" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
 </Project>
